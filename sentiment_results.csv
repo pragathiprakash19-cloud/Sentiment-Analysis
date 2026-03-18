@@ -1,0 +1,31 @@
+Review,Sentiment Score,Sentiment
+This product is amazing,0.6000000000000001,Positive
+I love this phone,0.5,Positive
+Very bad experience,-0.9099999999999998,Negative
+Not worth the money,-0.15,Negative
+Excellent quality,1.0,Positive
+Worst product ever,-1.0,Negative
+Good value for money,0.7,Positive
+It works fine,0.4166666666666667,Positive
+I hate this product,-0.8,Negative
+I am very happy,1.0,Positive
+The service is terrible,-1.0,Negative
+Amazing performance,0.6000000000000001,Positive
+Really satisfied,0.5,Positive
+Very disappointed,-0.9750000000000001,Negative
+Average quality,-0.15,Negative
+It works perfectly,1.0,Positive
+Bad quality,-0.6999999999999998,Negative
+Fine product,0.4166666666666667,Positive
+Great purchase,0.8,Positive
+Not bad not good,-2.7755575615628914e-17,Neutral
+Highly recommended,0.16,Positive
+Awful product,-1.0,Negative
+Terrible experience,-1.0,Negative
+It works normally,0.15,Positive
+Superb design,1.0,Positive
+Waste of money,-0.2,Negative
+The product is okay,0.5,Positive
+Worst product ever,-1.0,Negative
+Very bad quality,-0.9099999999999998,Negative
+It is a average,-0.15,Negative
